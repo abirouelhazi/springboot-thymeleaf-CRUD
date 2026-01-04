@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Ajouter une personne</title>
+</head>
+<body>
+    <h1>Ajouter une personne</h1>
+    
+    <form th:action="@{/savePerson}" th:object="${personne}" method="post">
+        <label>Nom: <input type="text" th:field="*{nom}" /></label><br>
+        <label>Prénom: <input type="text" th:field="*{prenom}" /></label><br>
+        <label>Âge: <input type="number" th:field="*{age}" /></label><br>
+        <button type="submit">Créer</button>
+    </form>
+</body>
+</html>
