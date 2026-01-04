@@ -31,32 +31,6 @@ This project follows the **MVC architecture** and is designed for learning and d
 - HTML
 - CSS
 
-### Database
-- H2 / MySQL / PostgreSQL (depending on configuration)
-
-## Project Structure
-
-ProjetThymeleaf/
-├── src/main/java/com/example/ProjetThymeleaf
-│ ├── controller/
-│ │ └── PersonneController.java
-│ ├── model/
-│ │ └── Personne.java
-│ ├── service/
-│ │ └── PersonneService.java
-│ └── ProjetThymeleafApplication.java
-│
-├── src/main/resources
-│ ├── templates/
-│ │ ├── addPerson.html
-│ │ ├── ListPerson.html
-│ │ └── test.html
-│ └── application.properties
-│
-├── pom.xml
-└── README.md
-
-
 ## How to Run the Project
 
 ### Prerequisites
